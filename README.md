@@ -435,4 +435,39 @@ npm run dev
 
 ---
 
+## Application Screenshots
+
+Login Page
+<img width="1647" height="861" alt="login page" src="https://github.com/user-attachments/assets/c748c67a-eb6f-4823-88c6-d4260297e93a" />
+
+Signup page
+<img width="1650" height="862" alt="signup page" src="https://github.com/user-attachments/assets/4aac2b40-7759-4a1a-9fc2-fa4f8abe5fe7" />
+
+User Dashboard
+<img width="1632" height="870" alt="dashboard" src="https://github.com/user-attachments/assets/a4ae1134-6c65-42b8-92b5-10f25b63fcdb" />
+
+Resource pages
+<img width="1636" height="861" alt="resource page" src="https://github.com/user-attachments/assets/045d5010-5214-468f-9ddf-37012259bf56" />
+
+<img width="1627" height="872" alt="resource description page" src="https://github.com/user-attachments/assets/459b903c-b985-475a-9a7b-5048b0eed402" />
+
+Admin Dashboard
+<img width="1652" height="862" alt="admin dashboard" src="https://github.com/user-attachments/assets/ad31abb0-9837-434f-983a-36025a602035" />
+
+Admin Resource page
+<img width="1651" height="852" alt="admin resource page" src="https://github.com/user-attachments/assets/8d778159-16c0-4953-950e-95160d9552bf" />
+
+Add new resource
+<img width="1632" height="855" alt="add new resource" src="https://github.com/user-attachments/assets/38546700-1805-4271-bfbf-7a531c8fd433" />
+
+edit resource details
+<img width="1622" height="867" alt="edit resource" src="https://github.com/user-attachments/assets/a3a5d7f2-473c-492d-951c-2e00a96846b0" />
+
+
+
+
+
+
+
+
 *IT3030 PAF 2026 — Smart Campus Group 88*
